@@ -444,11 +444,3 @@ sudo systemctl status jenkins
 ```
 
 Application URL: http://43.204.227.179/
-
----
-
-**Project:** Docker + Jenkins + AWS EC2 CI/CD Deployment
-
-**Application:** Kanban Dashboard
-
-**GitHub:** https://github.com/Vennilavanguvi/kanban-dashboard
