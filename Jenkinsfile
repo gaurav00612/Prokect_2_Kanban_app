@@ -7,7 +7,7 @@ pipeline {
         CONTAINER_NAME = "kanban-dashboard"
         NEW_CONTAINER = "kanban-dashboard-new"
         DOCKER_CREDENTIALS = "dockerhub-creds"
-        APP_PORT = "8080"
+        APP_PORT = "8081"
     }
 
     stages {
